@@ -1,0 +1,5 @@
+cocotb==1.8.0
+pyuvm==2.6.0
+cocotb-coverage==1.1.0
+numpy==1.26.0
+pytest==7.4.0

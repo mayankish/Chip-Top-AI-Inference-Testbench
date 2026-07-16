@@ -1,0 +1,64 @@
+<top abs_name="top" size="40" coverage="40" cover_percentage="100.0">
+  <matrix_pattern_cg size="24" coverage="24" cover_percentage="100.0" abs_name="top.matrix_pattern_cg">
+    <cp_weight_range size="4" coverage="4" cover_percentage="100.0" abs_name="top.matrix_pattern_cg.cp_weight_range" weight="1" at_least="1">
+      <bin0 bin="zero" hits="290" abs_name="top.matrix_pattern_cg.cp_weight_range.bin0" />
+      <bin1 bin="low" hits="9568" abs_name="top.matrix_pattern_cg.cp_weight_range.bin1" />
+      <bin2 bin="mid" hits="19629" abs_name="top.matrix_pattern_cg.cp_weight_range.bin2" />
+      <bin3 bin="high" hits="9873" abs_name="top.matrix_pattern_cg.cp_weight_range.bin3" />
+    </cp_weight_range>
+    <cp_activation_range size="4" coverage="4" cover_percentage="100.0" abs_name="top.matrix_pattern_cg.cp_activation_range" weight="1" at_least="1">
+      <bin0 bin="zero" hits="207" abs_name="top.matrix_pattern_cg.cp_activation_range.bin0" />
+      <bin1 bin="low" hits="9737" abs_name="top.matrix_pattern_cg.cp_activation_range.bin1" />
+      <bin2 bin="mid" hits="19708" abs_name="top.matrix_pattern_cg.cp_activation_range.bin2" />
+      <bin3 bin="high" hits="9708" abs_name="top.matrix_pattern_cg.cp_activation_range.bin3" />
+    </cp_activation_range>
+    <cross_weight_activation size="16" coverage="16" cover_percentage="100.0" abs_name="top.matrix_pattern_cg.cross_weight_activation" weight="1" at_least="1">
+      <bin0 bin="('zero', 'zero')" hits="3" abs_name="top.matrix_pattern_cg.cross_weight_activation.bin0" />
+      <bin1 bin="('zero', 'low')" hits="68" abs_name="top.matrix_pattern_cg.cross_weight_activation.bin1" />
+      <bin2 bin="('zero', 'mid')" hits="152" abs_name="top.matrix_pattern_cg.cross_weight_activation.bin2" />
+      <bin3 bin="('zero', 'high')" hits="67" abs_name="top.matrix_pattern_cg.cross_weight_activation.bin3" />
+      <bin4 bin="('low', 'zero')" hits="47" abs_name="top.matrix_pattern_cg.cross_weight_activation.bin4" />
+      <bin5 bin="('low', 'low')" hits="2330" abs_name="top.matrix_pattern_cg.cross_weight_activation.bin5" />
+      <bin6 bin="('low', 'mid')" hits="4798" abs_name="top.matrix_pattern_cg.cross_weight_activation.bin6" />
+      <bin7 bin="('low', 'high')" hits="2393" abs_name="top.matrix_pattern_cg.cross_weight_activation.bin7" />
+      <bin8 bin="('mid', 'zero')" hits="104" abs_name="top.matrix_pattern_cg.cross_weight_activation.bin8" />
+      <bin9 bin="('mid', 'low')" hits="4921" abs_name="top.matrix_pattern_cg.cross_weight_activation.bin9" />
+      <bin10 bin="('mid', 'mid')" hits="9892" abs_name="top.matrix_pattern_cg.cross_weight_activation.bin10" />
+      <bin11 bin="('mid', 'high')" hits="4712" abs_name="top.matrix_pattern_cg.cross_weight_activation.bin11" />
+      <bin12 bin="('high', 'zero')" hits="53" abs_name="top.matrix_pattern_cg.cross_weight_activation.bin12" />
+      <bin13 bin="('high', 'low')" hits="2418" abs_name="top.matrix_pattern_cg.cross_weight_activation.bin13" />
+      <bin14 bin="('high', 'mid')" hits="4866" abs_name="top.matrix_pattern_cg.cross_weight_activation.bin14" />
+      <bin15 bin="('high', 'high')" hits="2536" abs_name="top.matrix_pattern_cg.cross_weight_activation.bin15" />
+    </cross_weight_activation>
+  </matrix_pattern_cg>
+  <dma_transfer_cg size="8" coverage="8" cover_percentage="100.0" abs_name="top.dma_transfer_cg">
+    <cp_burst_len size="5" coverage="5" cover_percentage="100.0" abs_name="top.dma_transfer_cg.cp_burst_len" weight="1" at_least="1">
+      <bin0 bin="1" hits="1" abs_name="top.dma_transfer_cg.cp_burst_len.bin0" />
+      <bin1 bin="2" hits="1" abs_name="top.dma_transfer_cg.cp_burst_len.bin1" />
+      <bin2 bin="4" hits="1" abs_name="top.dma_transfer_cg.cp_burst_len.bin2" />
+      <bin3 bin="8" hits="1231" abs_name="top.dma_transfer_cg.cp_burst_len.bin3" />
+      <bin4 bin="16" hits="1" abs_name="top.dma_transfer_cg.cp_burst_len.bin4" />
+    </cp_burst_len>
+    <cp_dst_sel size="3" coverage="3" cover_percentage="100.0" abs_name="top.dma_transfer_cg.cp_dst_sel" weight="1" at_least="1">
+      <bin0 bin="weights" hits="616" abs_name="top.dma_transfer_cg.cp_dst_sel.bin0" />
+      <bin1 bin="activations" hits="615" abs_name="top.dma_transfer_cg.cp_dst_sel.bin1" />
+      <bin2 bin="readback" hits="4" abs_name="top.dma_transfer_cg.cp_dst_sel.bin2" />
+    </cp_dst_sel>
+  </dma_transfer_cg>
+  <back_to_back_cg size="4" coverage="4" cover_percentage="100.0" abs_name="top.back_to_back_cg">
+    <cp_gap_cycles size="4" coverage="4" cover_percentage="100.0" abs_name="top.back_to_back_cg.cp_gap_cycles" weight="1" at_least="1">
+      <bin0 bin="no_gap" hits="240" abs_name="top.back_to_back_cg.cp_gap_cycles.bin0" />
+      <bin1 bin="short" hits="125" abs_name="top.back_to_back_cg.cp_gap_cycles.bin1" />
+      <bin2 bin="medium" hits="125" abs_name="top.back_to_back_cg.cp_gap_cycles.bin2" />
+      <bin3 bin="long" hits="125" abs_name="top.back_to_back_cg.cp_gap_cycles.bin3" />
+    </cp_gap_cycles>
+  </back_to_back_cg>
+  <inference_count_cg size="4" coverage="4" cover_percentage="100.0" abs_name="top.inference_count_cg">
+    <cp_count size="4" coverage="4" cover_percentage="100.0" abs_name="top.inference_count_cg.cp_count" weight="1" at_least="1">
+      <bin0 bin="one" hits="5" abs_name="top.inference_count_cg.cp_count.bin0" />
+      <bin1 bin="few" hits="30" abs_name="top.inference_count_cg.cp_count.bin1" />
+      <bin2 bin="many" hits="180" abs_name="top.inference_count_cg.cp_count.bin2" />
+      <bin3 bin="stress" hits="400" abs_name="top.inference_count_cg.cp_count.bin3" />
+    </cp_count>
+  </inference_count_cg>
+</top>

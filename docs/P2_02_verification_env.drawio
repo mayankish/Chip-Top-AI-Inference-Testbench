@@ -1,0 +1,95 @@
+<mxfile host="app.diagrams.net" agent="Claude" version="24.0.0">
+  <diagram id="p2b_verif" name="P2 Verification Environment">
+    <mxGraphModel dx="1200" dy="780" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="720" math="0" shadow="0" background="#14172B">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="t1" value="P2 &#183; Chip-Top Inference &#8212; pyuvm Verification Environment" style="text;html=1;align=left;verticalAlign=middle;fontColor=#FFFFFF;fontFamily=Helvetica;fontStyle=1;fontSize=24;" vertex="1" parent="1">
+          <mxGeometry x="40" y="16" width="1000" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="t2" value="ChipTopEnv &#8212; 3 formal agents, a backdoor-reading scoreboard, and a numpy golden model" style="text;html=1;align=left;verticalAlign=middle;fontColor=#9AA3BD;fontFamily=Helvetica;fontStyle=0;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="58" width="1000" height="22" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ca" value="ChipTopEnv &#8212; pyuvm Verification" style="swimlane;rounded=1;arcSize=4;whiteSpace=wrap;html=1;startSize=44;fillColor=#241F38;strokeColor=#8B72C4;strokeWidth=2;fontColor=#FFFFFF;fontStyle=1;fontSize=17;fontFamily=Helvetica;verticalAlign=middle;swimlaneFillColor=#241F38;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="120" width="780" height="480" as="geometry" />
+        </mxCell>
+        <mxCell id="n1" value="&#127919; CSRAgent&lt;br&gt;&lt;font style='font-weight:normal;font-size:10px'&gt;active&lt;br&gt;Sequencer &#183; Driver (bit-bang) &#183; Monitor&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#5B93D3;strokeColor=none;fontColor=#FFFFFF;fontStyle=1;fontSize=13;fontFamily=Helvetica;shadow=1;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="ca">
+          <mxGeometry x="30" y="55" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" value="&#127919; AXIMasterAgent&lt;br&gt;&lt;font style='font-weight:normal;font-size:10px'&gt;active&lt;br&gt;generic AXI4-Lite r/w + burst&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#5B93D3;strokeColor=none;fontColor=#FFFFFF;fontStyle=1;fontSize=13;fontFamily=Helvetica;shadow=1;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="ca">
+          <mxGeometry x="270" y="55" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" value="&#128065; AXISMonitorAgent&lt;br&gt;&lt;font style='font-weight:normal;font-size:10px'&gt;passive&lt;br&gt;reconstructs DMA stream bursts&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#5B93D3;strokeColor=none;fontColor=#FFFFFF;fontStyle=1;fontSize=13;fontFamily=Helvetica;shadow=1;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="ca">
+          <mxGeometry x="510" y="55" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" value="&#9878; InferenceScoreboard&lt;br&gt;&lt;font style='font-weight:normal;font-size:11px'&gt;backdoor-reads output_bram on every inference_done; bumps ERROR_COUNT; UVMFatalError on mismatch&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#DB6E63;strokeColor=none;fontColor=#FFFFFF;fontStyle=1;fontSize=14;fontFamily=Helvetica;shadow=1;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="ca">
+          <mxGeometry x="30" y="165" width="700" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" value="&#128202; functional_coverage.py&lt;br&gt;&lt;font style='font-weight:normal;font-size:11px'&gt;4 covergroups, 7 coverpoints/crosses&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#5B93D3;strokeColor=none;fontColor=#FFFFFF;fontStyle=1;fontSize=14;fontFamily=Helvetica;shadow=1;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="ca">
+          <mxGeometry x="30" y="270" width="340" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="n6" value="&#128209; 4 Virtual Sequences&lt;br&gt;&lt;font style='font-weight:normal;font-size:10px'&gt;WeightLoadSeq &#183; InferenceSeq &#183; BackToBackSeq &#183; StressSeq&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#5B93D3;strokeColor=none;fontColor=#FFFFFF;fontStyle=1;fontSize=14;fontFamily=Helvetica;shadow=1;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="ca">
+          <mxGeometry x="390" y="270" width="340" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="n7" value="&#9989; 6/6 PASS &#183; 100% cumulative coverage" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#6FBF73;strokeColor=none;fontColor=#14321A;fontStyle=1;fontSize=15;fontFamily=Helvetica;shadow=1;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="ca">
+          <mxGeometry x="30" y="365" width="700" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="cb" value="Golden Reference" style="swimlane;rounded=1;arcSize=4;whiteSpace=wrap;html=1;startSize=44;fillColor=#17301B;strokeColor=#5FA365;strokeWidth=2;fontColor=#FFFFFF;fontStyle=1;fontSize=17;fontFamily=Helvetica;verticalAlign=middle;swimlaneFillColor=#17301B;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="860" y="120" width="300" height="480" as="geometry" />
+        </mxCell>
+        <mxCell id="n8" value="&#128290; matmul_golden.py&lt;br&gt;&lt;font style='font-weight:normal;font-size:11px'&gt;numpy INT8&#215;INT8&#8594;INT32&lt;br&gt;reference model, used for&lt;br&gt;every inference comparison&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#6FBF73;strokeColor=none;fontColor=#14321A;fontStyle=1;fontSize=14;fontFamily=Helvetica;shadow=1;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="cb">
+          <mxGeometry x="30" y="170" width="240" height="140" as="geometry" />
+        </mxCell>
+
+        <mxCell id="leg1" value="Orchestration" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#9B7FD4;strokeColor=none;fontColor=#FFFFFF;fontStyle=1;fontSize=11;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="640" width="150" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="leg2" value="Agent / Step" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#5B93D3;strokeColor=none;fontColor=#FFFFFF;fontStyle=1;fontSize=11;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="210" y="640" width="140" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="leg3" value="Critical / Check" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#DB6E63;strokeColor=none;fontColor=#FFFFFF;fontStyle=1;fontSize=11;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="370" y="640" width="150" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="leg4" value="Pass / Result" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#6FBF73;strokeColor=none;fontColor=#14321A;fontStyle=1;fontSize=11;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="540" y="640" width="150" height="28" as="geometry" />
+        </mxCell>
+
+        <mxCell id="badge_bg" value="" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="640" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="badge_icon" value="" style="dashed=0;outlineConnect=0;html=1;align=center;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;shape=mxgraph.weblogos.github;" vertex="1" parent="1">
+          <mxGeometry x="1033" y="643" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="badge_text" value="Tesla DV Portfolio &#183; P2 (flagship)" style="text;html=1;align=left;verticalAlign=middle;fontColor=#9AA3BD;fontFamily=Helvetica;fontStyle=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="985" y="675" width="220" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#B9C0D4;strokeWidth=1.5;endArrow=blockThin;endFill=1;endSize=7;" edge="1" parent="ca" source="n6" target="n1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#B9C0D4;strokeWidth=1.5;endArrow=blockThin;endFill=1;endSize=7;" edge="1" parent="ca" source="n1" target="n4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#B9C0D4;strokeWidth=1.5;endArrow=blockThin;endFill=1;endSize=7;" edge="1" parent="ca" source="n3" target="n4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="sample" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#B9C0D4;strokeWidth=1.5;fontColor=#E7E9F2;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#241F38;endArrow=blockThin;endFill=1;endSize=7;" edge="1" parent="ca" source="n6" target="n5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#B9C0D4;strokeWidth=1.5;endArrow=blockThin;endFill=1;endSize=7;" edge="1" parent="ca" source="n4" target="n7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="compares against" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#7FAE85;strokeWidth=1.5;fontColor=#B9DABF;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#14172B;endArrow=blockThin;endFill=1;endSize=7;" edge="1" parent="1" source="n4" target="n8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#B9C0D4;strokeWidth=1.5;endArrow=blockThin;endFill=1;endSize=7;" edge="1" parent="ca" source="n2" target="n4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

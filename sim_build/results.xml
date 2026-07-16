@@ -1,0 +1,11 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1783761360" />
+    <testcase name="test_weight_load" classname="tb.tests.test_weight_load" file="/mnt/e/Tesla_Projects/Tesla/tesla_dv_portfolio/P2_chip_top_inference_tb/tb/tests/test_weight_load.py" lineno="76" time="0.02358555793762207" sim_time_ns="470.001" ratio_time="19927.49127423806" />
+    <testcase name="test_single_inference" classname="tb.tests.test_single_inference" file="/mnt/e/Tesla_Projects/Tesla/tesla_dv_portfolio/P2_chip_top_inference_tb/tb/tests/test_single_inference.py" lineno="78" time="0.05593132972717285" sim_time_ns="1090.001" ratio_time="19488.20107293909" />
+    <testcase name="test_back_to_back" classname="tb.tests.test_back_to_back" file="/mnt/e/Tesla_Projects/Tesla/tesla_dv_portfolio/P2_chip_top_inference_tb/tb/tests/test_back_to_back.py" lineno="68" time="0.34981608390808105" sim_time_ns="10490.001" ratio_time="29987.18893313205" />
+    <testcase name="test_boundary_conditions" classname="tb.tests.test_boundary_conditions" file="/mnt/e/Tesla_Projects/Tesla/tesla_dv_portfolio/P2_chip_top_inference_tb/tb/tests/test_boundary_conditions.py" lineno="132" time="0.10303425788879395" sim_time_ns="4210.001" ratio_time="40860.20597677233" />
+    <testcase name="test_random_regression" classname="tb.tests.test_random_regression" file="/mnt/e/Tesla_Projects/Tesla/tesla_dv_portfolio/P2_chip_top_inference_tb/tb/tests/test_random_regression.py" lineno="74" time="3.351060628890991" sim_time_ns="104090.001" ratio_time="31061.80774605914" />
+    <testcase name="test_stress" classname="tb.tests.test_stress" file="/mnt/e/Tesla_Projects/Tesla/tesla_dv_portfolio/P2_chip_top_inference_tb/tb/tests/test_stress.py" lineno="101" time="18.408246994018555" sim_time_ns="599970.001" ratio_time="32592.457130488852" />
+  </testsuite>
+</testsuites>

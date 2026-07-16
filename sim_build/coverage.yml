@@ -1,0 +1,121 @@
+top:
+  cover_percentage: 100.0
+  coverage: 40
+  size: 40
+  type: <class 'cocotb_coverage.coverage.CoverItem'>
+top.back_to_back_cg:
+  cover_percentage: 100.0
+  coverage: 4
+  size: 4
+  type: <class 'cocotb_coverage.coverage.CoverItem'>
+top.back_to_back_cg.cp_gap_cycles:
+  at_least: 1
+  bins:_hits:
+    long: 125
+    medium: 125
+    no_gap: 240
+    short: 125
+  cover_percentage: 100.0
+  coverage: 4
+  size: 4
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+top.dma_transfer_cg:
+  cover_percentage: 100.0
+  coverage: 8
+  size: 8
+  type: <class 'cocotb_coverage.coverage.CoverItem'>
+top.dma_transfer_cg.cp_burst_len:
+  at_least: 1
+  bins:_hits:
+    1: 1
+    2: 1
+    4: 1
+    8: 1231
+    16: 1
+  cover_percentage: 100.0
+  coverage: 5
+  size: 5
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+top.dma_transfer_cg.cp_dst_sel:
+  at_least: 1
+  bins:_hits:
+    activations: 615
+    readback: 4
+    weights: 616
+  cover_percentage: 100.0
+  coverage: 3
+  size: 3
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+top.inference_count_cg:
+  cover_percentage: 100.0
+  coverage: 4
+  size: 4
+  type: <class 'cocotb_coverage.coverage.CoverItem'>
+top.inference_count_cg.cp_count:
+  at_least: 1
+  bins:_hits:
+    few: 30
+    many: 180
+    one: 5
+    stress: 400
+  cover_percentage: 100.0
+  coverage: 4
+  size: 4
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+top.matrix_pattern_cg:
+  cover_percentage: 100.0
+  coverage: 24
+  size: 24
+  type: <class 'cocotb_coverage.coverage.CoverItem'>
+top.matrix_pattern_cg.cp_activation_range:
+  at_least: 1
+  bins:_hits:
+    high: 9708
+    low: 9737
+    mid: 19708
+    zero: 207
+  cover_percentage: 100.0
+  coverage: 4
+  size: 4
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+top.matrix_pattern_cg.cp_weight_range:
+  at_least: 1
+  bins:_hits:
+    high: 9873
+    low: 9568
+    mid: 19629
+    zero: 290
+  cover_percentage: 100.0
+  coverage: 4
+  size: 4
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+top.matrix_pattern_cg.cross_weight_activation:
+  at_least: 1
+  bins:_hits:
+    ('high', 'high'): 2536
+    ('high', 'low'): 2418
+    ('high', 'mid'): 4866
+    ('high', 'zero'): 53
+    ('low', 'high'): 2393
+    ('low', 'low'): 2330
+    ('low', 'mid'): 4798
+    ('low', 'zero'): 47
+    ('mid', 'high'): 4712
+    ('mid', 'low'): 4921
+    ('mid', 'mid'): 9892
+    ('mid', 'zero'): 104
+    ('zero', 'high'): 67
+    ('zero', 'low'): 68
+    ('zero', 'mid'): 152
+    ('zero', 'zero'): 3
+  cover_percentage: 100.0
+  coverage: 16
+  size: 16
+  type: <class 'cocotb_coverage.coverage.CoverCross'>
+  weight: 1
